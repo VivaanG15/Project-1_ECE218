@@ -1,0 +1,2 @@
+source /Users/vivaangupta/ECE218_Activity2/build/bootloader/gdbinit/symbols
+source /Users/vivaangupta/ECE218_Activity2/build/bootloader/gdbinit/connect
